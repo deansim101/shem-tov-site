@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>The Goode Name - Pair</title>
+<style>body{font:16px/1.6 -apple-system,system-ui,sans-serif;max-width:680px;margin:40px auto;padding:0 20px;color:#222;text-align:center}h1{font-size:28px}.code{font:800 48px/1.2 ui-rounded,-apple-system,system-ui,sans-serif;letter-spacing:8px;margin:18px 0;direction:ltr}.btn{display:inline-block;background:#1B1830;color:#fff;text-decoration:none;font-weight:600;padding:14px 28px;border-radius:999px;margin:8px 0}.note{color:#666;font-size:15px}.he{direction:rtl;border-top:1px solid #ddd;margin-top:36px;padding-top:20px}@media(prefers-color-scheme:dark){body{background:#111;color:#eee}.btn{background:#eee;color:#111}.note{color:#aaa}.he{border-color:#333}}</style></head>
+<body>
+<h1>The Goode Name</h1>
+<p>Your partner invited you to pick a baby name together.</p>
+<div class="code" id="code"></div>
+<p id="bad" class="note" hidden>This link has no valid code. Ask the person who invited you to send it again.</p>
+<p><a class="btn open" href="#">Open in the app</a></p>
+<p class="note">Or open the app and type the code under Settings &gt; Partner &gt; Have a code?</p>
+<p class="note">Don't have the app yet? Ask the person who invited you for the app link, then come back to this page.</p>
+
+<div class="he" lang="he">
+<h1>שם טוב</h1>
+<p>הוזמנת לבחור שם לתינוק יחד.</p>
+<p id="bad-he" class="note" hidden>בקישור הזה אין קוד תקין. כדאי לבקש ממי שהזמין אותך לשלוח אותו שוב.</p>
+<p><a class="btn open" href="#">פתיחה באפליקציה</a></p>
+<p class="note">או לפתוח את האפליקציה ולהקליד את הקוד בהגדרות &gt; בן/בת זוג &gt; יש לך קוד?</p>
+<p class="note">עוד אין לך את האפליקציה? כדאי לבקש ממי שהזמין אותך את הקישור לאפליקציה, ואז לחזור לדף הזה.</p>
+</div>
+
+<script>
+(function () {
+  // Same rules as the app: uppercase, no spaces or dashes, 6 characters without look-alikes (no 0/O, 1/I/L).
+  var raw = new URLSearchParams(location.search).get("c") || "";
+  var code = raw.toUpperCase().replace(/[\s-]/g, "");
+  var ok = /^[ABCDEFGHJKMNPQRSTUVWXYZ2-9]{6}$/.test(code);
+  var links = document.querySelectorAll("a.open");
+  if (!ok) {
+    document.getElementById("bad").hidden = false;
+    document.getElementById("bad-he").hidden = false;
+    for (var i = 0; i < links.length; i++) links[i].parentNode.hidden = true;
+    return;
+  }
+  document.getElementById("code").textContent = code;
+  var app = "goodename://pair?c=" + code;
+  for (var j = 0; j < links.length; j++) links[j].href = app;
+  // Try the app right away; if it isn't installed nothing happens and the page stays.
+  setTimeout(function () { location.href = app; }, 300);
+})();
+</script>
+</body></html>
