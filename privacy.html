@@ -1,25 +1,100 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>The Goode Name - Privacy Policy</title>
-<style>body{font:16px/1.6 -apple-system,system-ui,sans-serif;max-width:680px;margin:40px auto;padding:0 20px;color:#222}h1{font-size:28px}h2{font-size:19px;margin-top:28px}.he{direction:rtl;text-align:right;border-top:1px solid #ddd;margin-top:40px;padding-top:20px}@media(prefers-color-scheme:dark){body{background:#111;color:#eee}}</style></head>
+<style>body{font:16px/1.6 -apple-system,system-ui,sans-serif;max-width:680px;margin:40px auto;padding:0 20px;color:#222}h1{font-size:28px}h2{font-size:19px;margin-top:28px}ul{padding-left:20px}.he{direction:rtl;text-align:right;border-top:1px solid #ddd;margin-top:40px;padding-top:20px}.he ul{padding-left:0;padding-right:20px}@media(prefers-color-scheme:dark){body{background:#111;color:#eee}a{color:#9cf}.he{border-color:#333}}</style></head>
 <body>
 <h1>The Goode Name Privacy Policy</h1>
-<p>Last updated: November 26, 2026</p>
-<p>The Goode Name (שם טוב) is a baby-name app. It has no accounts, no ads, no analytics and no tracking. The developer does not collect your name, contact details or any information that identifies you.</p>
-<h2>What stays on your iPhone</h2>
-<p>The names you like and pass, your filters and what the app learns about your taste are saved only on your iPhone.</p>
-<h2>Sharing with your partner (optional)</h2>
-<p>If you pair with a partner, the app shares the baby names you liked and starred with that person through Apple iCloud (CloudKit). Pairing creates a private room with a long random id that only your two phones know; the 6-letter invite code works for 24 hours and only once. The room holds only baby-name lists, never your name, Apple ID or contact details. Names you pass are never shared. Disconnecting in Settings deletes your list from the room. Apple's handling of iCloud data is covered by Apple's privacy policy.</p>
-<h2>Name suggestions by Claude</h2>
-<p>To suggest and rank names, the app sends the baby names you liked and passed (with their attributes, like origin and length) to the developer's server, which passes them to Anthropic's Claude and returns the suggestions. Nothing else is sent: no name of yours, no Apple ID, no location. The server does not store the name lists. To block misuse it checks that requests come from a genuine copy of the app (Apple App Attest) and keeps a random per-device key and a daily request count, which identify a device install, not a person. Anthropic's handling of that data is covered by Anthropic's privacy policy.</p>
-<h2>Children</h2>
-<p>The app is for parents choosing a name. It does not knowingly collect information from anyone.</p>
-<h2>Contact</h2>
-<p>Email: thegoodename.app@gmail.com</p>
-<div class="he">
+<p>Last updated: November 27, 2026</p>
+<p>The Goode Name (שם טוב) is a baby-name app made by Dean Simon, an individual developer, who is responsible for the data described here (the "controller"). Contact: thegoodename.app@gmail.com.</p>
+<p>The app has no accounts, no ads, no analytics and no tracking. It never asks for your name, email, phone number or location.</p>
+
+<h2>1. What stays on your iPhone</h2>
+<p>The names you like and pass, your filters, your finalists and what the app learns about your taste are saved only on your iPhone. Deleting the app deletes them.</p>
+
+<h2>2. Sharing with your partner (optional)</h2>
+<p>If you pair with a partner, the app stores the baby names you liked and starred in Apple iCloud (CloudKit) so your partner's phone can read them. Names you pass are never shared.</p>
+<ul>
+<li>The lists are encrypted on your phone with a key that only your two phones have. Apple and anyone else who sees the stored records see random identifiers and encrypted data.</li>
+<li>The 6-letter invite code is valid for 24 hours and for one partner. It is deleted when your partner joins, when you cancel, or after it expires.</li>
+<li>The stored lists contain baby names only, never your name, Apple ID or contact details.</li>
+<li>Disconnecting in Settings deletes your list from iCloud.</li>
+</ul>
+<p>Purpose and legal basis: providing the partner matching you ask for. Apple processes this data as our service provider under <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>.</p>
+
+<h2>3. Name suggestions by Claude (optional, only with your permission)</h2>
+<p>The app asks before it uses Claude, and works fully without it. If you allow it, the app sends the baby names you liked and passed, with their attributes (such as origin and length), to the developer's server on Cloudflare, which passes them to Anthropic's Claude AI and returns suggested and ranked names. Nothing else about you is sent.</p>
+<ul>
+<li>The server does not store the name lists. Anthropic processes them to produce the answer under its <a href="https://www.anthropic.com/legal/commercial-terms">commercial terms</a> and <a href="https://www.anthropic.com/legal/privacy">privacy policy</a>, which do not allow training its models on this data.</li>
+<li>Suggestions are generated by AI and may be inaccurate. Name meanings in the app are AI-assisted and for inspiration only.</li>
+<li>You can turn Claude suggestions on or off at any time in Settings. Turning it off stops all sending right away.</li>
+</ul>
+<p>Legal basis: your consent, which you can withdraw at any time.</p>
+
+<h2>4. Abuse protection</h2>
+<p>To make sure requests come from a genuine copy of the app, the server uses Apple App Attest. It keeps a random key created by your device's App Attest, a request counter and a daily request count. This identifies an app install, not a person. Your IP address is used briefly, in hashed form, to limit the number of requests and is not stored or logged. The device key is deleted after 12 months without use.</p>
+<p>Legal basis: legitimate interest in keeping the service available and preventing misuse. Cloudflare processes this as our service provider under the <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare privacy policy</a>.</p>
+
+<h2>5. Where data is processed</h2>
+<p>Apple, Cloudflare and Anthropic may process data in the United States and other countries. They protect transfers under their own safeguards, such as the EU Standard Contractual Clauses and the EU-US Data Privacy Framework.</p>
+
+<h2>6. How long data is kept</h2>
+<ul>
+<li>On your iPhone: until you reset the app or delete it.</li>
+<li>Partner lists in iCloud: until you disconnect.</li>
+<li>Invite codes: at most 24 hours.</li>
+<li>Name lists sent for suggestions: not kept by the developer's server; kept by Anthropic only as its policy allows.</li>
+<li>Device key and request counts: until 12 months after last use.</li>
+</ul>
+
+<h2>7. Your rights</h2>
+<p>Depending on where you live (for example under the GDPR in the EU and UK, or the Israeli Privacy Protection Law), you can ask to access, correct or delete your data, object to processing, or withdraw consent. Most of this is in the app: Settings lets you reset your likes, disconnect from your partner and turn Claude suggestions off. Because the developer cannot link the device key to you, it is deleted automatically after 12 months without use. For anything else, email thegoodename.app@gmail.com. You can also complain to your local data protection authority, such as the Privacy Protection Authority in Israel.</p>
+
+<h2>8. Children</h2>
+<p>The app is for parents choosing a name. It is not directed at children and does not knowingly collect information from children.</p>
+
+<h2>9. Changes</h2>
+<p>If this policy changes, the new version is posted on this page with a new date.</p>
+
+<div class="he" lang="he">
 <h1>מדיניות פרטיות: שם טוב</h1>
-<p>אין באפליקציה חשבונות, פרסומות, אנליטיקה או מעקב. המפתח לא אוסף שום מידע עליכם.</p>
-<p>השמות שסימנתם, הסינון והלמידה נשמרים רק באייפון. אם מתחברים לבן/בת זוג, השמות שאהבתם וסימנתם בכוכב משותפים דרך iCloud של Apple בחדר פרטי עם מזהה אקראי ארוך שרק שני הטלפונים מכירים. קוד ההזמנה בן 6 האותיות תקף ל־24 שעות ולשימוש אחד. בחדר יש רק רשימות של שמות תינוקות, אף פעם לא השם שלכם, Apple ID או פרטי קשר. שמות שדילגתם עליהם לא משותפים לעולם. כדי להציע ולדרג שמות, האפליקציה שולחת את שמות התינוקות שאהבתם ושדילגתם עליהם לשרת של המפתח, שמעביר אותם ל־Claude של Anthropic. השרת לא שומר את הרשימות, ושומר רק מפתח אקראי למכשיר ומונה בקשות יומי כדי למנוע שימוש לרעה.</p>
-<p>יצירת קשר: Email: thegoodename.app@gmail.com</p>
+<p>עודכן: 27 בנובמבר 2026</p>
+<p>האפליקציה שם טוב (The Goode Name) פותחה על ידי דין סימון, מפתח פרטי, שאחראי למידע המתואר כאן. יצירת קשר: thegoodename.app@gmail.com.</p>
+<p>אין באפליקציה חשבונות, פרסומות, אנליטיקה או מעקב. היא לא מבקשת שם, מייל, טלפון או מיקום.</p>
+<h2>1. מה נשאר באייפון</h2>
+<p>השמות שאהבתם ושדילגתם עליהם, הסינון, הגמר ומה שהאפליקציה למדה על הטעם שלכם נשמרים רק באייפון. מחיקת האפליקציה מוחקת אותם.</p>
+<h2>2. שיתוף עם בן/בת הזוג (לא חובה)</h2>
+<ul>
+<li>אם מתחברים, השמות שאהבתם וסימנתם בכוכב נשמרים ב־iCloud של Apple כדי שהטלפון של בן/בת הזוג יוכל לקרוא אותם. שמות שדילגתם עליהם לא משותפים לעולם.</li>
+<li>הרשימות מוצפנות בטלפון במפתח שיש רק לשני הטלפונים שלכם. כל מי שרואה את הרשומות, כולל Apple, רואה מזהים אקראיים ומידע מוצפן.</li>
+<li>קוד ההזמנה בן 6 האותיות תקף ל־24 שעות ולבן/בת זוג אחד, ונמחק כשמצטרפים, כשמבטלים או כשהוא פג.</li>
+<li>ניתוק בהגדרות מוחק את הרשימה שלכם מ־iCloud.</li>
+</ul>
+<p>מטרה ובסיס חוקי: מתן שירות ההתאמה שביקשתם. Apple מעבדת את המידע כספקית שירות.</p>
+<h2>3. הצעות של Claude (רק באישורכם)</h2>
+<ul>
+<li>האפליקציה מבקשת רשות לפני השימוש ב־Claude ועובדת גם בלעדיו. אם תאשרו, היא שולחת את שמות התינוקות שאהבתם ושדילגתם עליהם, עם המאפיינים שלהם, לשרת של המפתח ב־Cloudflare, שמעביר אותם ל־Claude של Anthropic ומחזיר הצעות ודירוג. שום מידע אחר עליכם לא נשלח.</li>
+<li>השרת לא שומר את הרשימות. Anthropic מעבדת אותן לפי התנאים המסחריים ומדיניות הפרטיות שלה, שלא מתירים לאמן עליהן מודלים.</li>
+<li>ההצעות נוצרות על ידי בינה מלאכותית ועלולות להיות לא מדויקות. פירושי השמות נכתבו בעזרת בינה מלאכותית ונועדו להשראה בלבד.</li>
+<li>אפשר להפעיל או לכבות את הצעות Claude בכל רגע בהגדרות. כיבוי מפסיק כל שליחה מיד.</li>
+</ul>
+<p>בסיס חוקי: ההסכמה שלכם, שאפשר לבטל בכל עת.</p>
+<h2>4. הגנה מפני שימוש לרעה</h2>
+<p>כדי לוודא שהבקשות מגיעות מעותק אמיתי של האפליקציה, השרת משתמש ב־Apple App Attest ושומר מפתח אקראי שנוצר במכשיר, מונה בקשות וספירה יומית. המפתח מזהה התקנה, לא אדם. כתובת ה־IP משמשת לרגע, בצורה מגובבת, להגבלת מספר הבקשות, ולא נשמרת. המפתח נמחק אחרי 12 חודשים בלי שימוש. בסיס חוקי: אינטרס לגיטימי בשמירה על השירות. Cloudflare מעבדת את המידע כספקית שירות.</p>
+<h2>5. היכן המידע מעובד</h2>
+<p>Apple, Cloudflare ו־Anthropic עשויות לעבד מידע בארצות הברית ובמדינות אחרות, תחת אמצעי ההגנה שלהן.</p>
+<h2>6. כמה זמן המידע נשמר</h2>
+<ul>
+<li>באייפון: עד איפוס או מחיקת האפליקציה.</li>
+<li>רשימות משותפות ב־iCloud: עד הניתוק.</li>
+<li>קודי הזמנה: עד 24 שעות.</li>
+<li>שמות שנשלחו להצעות: לא נשמרים בשרת של המפתח; ב־Anthropic לפי המדיניות שלה.</li>
+<li>מפתח המכשיר והמונים: עד 12 חודשים אחרי השימוש האחרון.</li>
+</ul>
+<h2>7. הזכויות שלכם</h2>
+<p>לפי חוק הגנת הפרטיות בישראל, ה־GDPR באירופה ובבריטניה וחוקים דומים, אפשר לבקש לעיין במידע, לתקן או למחוק אותו, להתנגד לעיבוד או לבטל הסכמה. רוב זה נמצא באפליקציה: בהגדרות אפשר לאפס, להתנתק מבן/בת הזוג ולכבות את Claude. לכל דבר אחר: thegoodename.app@gmail.com. אפשר גם לפנות לרשות להגנת הפרטיות.</p>
+<h2>8. ילדים</h2>
+<p>האפליקציה מיועדת להורים שבוחרים שם. היא לא מיועדת לילדים ולא אוספת מידע מילדים ביודעין.</p>
+<h2>9. שינויים</h2>
+<p>אם המדיניות תשתנה, הגרסה החדשה תפורסם בעמוד הזה עם תאריך חדש.</p>
 </div>
 </body></html>
